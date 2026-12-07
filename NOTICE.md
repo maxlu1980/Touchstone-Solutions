@@ -17,4 +17,8 @@ Product data is taken from the Touchstone technical data sheets (TDS) for produc
 | MakeHuman / MPFB2 assets (body, skin, eyes, hair, work suit, shoes; `chars/worker_a.glb`, built by the owner's character pipeline) | the workers of the 3D scenes | CC0 1.0 Universal (public domain dedication) |
 | 內政部 20 m 數值地形模型 (Ministry of the Interior, Taiwan; Terrain-RGB tiles of OsmHackTW/terrain-rgb) | terrain of Taipei round the 3D jobsite | Open Government Data License, version 1.0 (政府資料開放授權條款第 1 版) |
 
+## Films
+
+The application films on the product sheets are Touchstone's own, published on the Touchstone Paint Viet Nam YouTube channel. They are embedded from YouTube and played by YouTube under its terms; nothing is loaded from YouTube until the visitor presses play (youtube-nocookie.com). The films are not copied into this site.
+
 Contact: touchstone@touchstone-paint.com
