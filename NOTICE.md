@@ -14,6 +14,7 @@ Product data is taken from the Touchstone technical data sheets (TDS) for produc
 | Noto Serif TC (Google Fonts, loaded at run time) | display type | SIL Open Font License 1.1 |
 | GLOBE 1 km land mask (NOAA) | dot map of the offices | public domain |
 | OpenStreetMap data (© OpenStreetMap contributors, via the mapstew vector tiles) | streets, buildings, rivers of Taipei round the 3D jobsite | Open Database License (ODbL) 1.0 |
+| MakeHuman / MPFB2 assets (body, skin, eyes, hair, work suit, shoes; `chars/worker_a.glb`, built by the owner's character pipeline) | the workers of the 3D scenes | CC0 1.0 Universal (public domain dedication) |
 | 內政部 20 m 數值地形模型 (Ministry of the Interior, Taiwan; Terrain-RGB tiles of OsmHackTW/terrain-rgb) | terrain of Taipei round the 3D jobsite | Open Government Data License, version 1.0 (政府資料開放授權條款第 1 版) |
 
 Contact: touchstone@touchstone-paint.com
